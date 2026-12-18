@@ -1,0 +1,10 @@
+# ninja log v7
+17	830	8192636217476679	CMakeFiles/gui.dir/libs/third_party/imgui/backends/imgui_impl_opengl3.cpp.obj	8a6143691a00946f
+14	969	8192636217476679	CMakeFiles/gui.dir/libs/third_party/imgui/backends/imgui_impl_glfw.cpp.obj	5f1591d822319815
+8	2172	8192636217337181	CMakeFiles/gui.dir/libs/third_party/imgui/imgui_tables.cpp.obj	19a5c0294a2354b2
+20	4168	8192636217572118	CMakeFiles/gui.dir/libs/third_party/implot/implot.cpp.obj	10a107e8d2cea9e8
+6	4499	8192636217337181	CMakeFiles/gui.dir/libs/third_party/imgui/imgui_draw.cpp.obj	3d2ac1660992998b
+11	5214	8192636217476679	CMakeFiles/gui.dir/libs/third_party/imgui/imgui_widgets.cpp.obj	274d4a9fe8e44c44
+3	7520	8192636217337181	CMakeFiles/gui.dir/libs/third_party/imgui/imgui.cpp.obj	cdc71b5fc939ecfb
+23	95059	8192636217621324	CMakeFiles/gui.dir/libs/third_party/implot/implot_items.cpp.obj	731b047dabc5c12b
+95067	95591	8192637167924259	libgui.a	95f1d100f45feb7b

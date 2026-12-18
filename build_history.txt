@@ -1,0 +1,66 @@
+    1  pacman -S mingw-w64-ucrt-x86_64-gcc
+    2  pacman -S --needed base-devel mingw-w64-ucrt-x86_64-toolchain
+    3  gcc --version
+    4  g++ --version
+    5  gbd --version
+    6  gdb --version
+    7  pacman -S --needed base-devel mingw-w64-ucrt-x86_64-toolchain
+    8  pacman -Syu
+    9  pacman -Syu
+   10  pacman -S --needed mingw-w64-ucrt-x86_64-gcc mingw-w64-ucrt-x86_64-cmake     mingw-w64-ucrt-x86_64-ninja mingw-w64-ucrt-x86_64-glfw git
+   11  pacman -Ss imgui
+   12  pacman -Ss implot
+   13  pacman -S --needed mingw-w64-clang-aarch64-vsgimgui git
+   14  pacman -S --needed mingw-w64-ucrt-x86_64-vsgimgui git
+   15  pacman -Ss implot
+   16  pacman -S implot
+   17  pacman -S --needed mingw-w64-ucrt-x86_64-implot git
+   18  pacman -Ss implot
+   19  git submodule add https://github.com/ocornut/imgui.git third_party/imgui
+   20  git submodule add https://github.com/ocornut/imgui.git third_party/imgui
+   21  git submodule add https://github.com/ocornut/imgui third_party/imgui
+   22  git remote -v
+   23  pacman -S mingw-w64-ucrt-x86_64-git
+   24  git submodule add https://github.com/ocornut/imgui.git third_party/imgui
+   25  git submodule add https://github.com/ocornut/imgui.com third_party/imgui
+   26  git --help
+   27  git submodule add https://github.com/epezent/implot.git third_party/implot
+   28  cd cdsktop
+   29  cd desktop
+   30  explorer.exe .
+   31  cd ~/viewer/libs
+   32  git submodule add https://github.com/epezent/implot.git third_party/implot
+   33  git config --global user.name hin0102
+   34  git config --global user.email hinata0102.na@gmail.com
+   35  git init
+   36  git submodule add https://github.com/epezent/implot.git third_party/implot
+   37  git submodule add https://github.com/epezent/implot.git third_party/implot
+   38  git submodule add https://github.com/ocornut/imgui.com third_party/imgui
+   39  git submodule add https://github.com/ocornut/imgui.git third_party/imgui
+   40  cmake --version
+   41  pacman -QI imgui
+   42  pacman -Ql imgui
+   43  git -C third_party/imgui describe --tags
+   44  grep "define IMGUI_VERSION " third_party/imgui/imgui.h
+   45  grep "define IMPLOT_VERSION " third_party/implot/implot.h
+   46  git -C third_party/implot log -1 --format="%h %ci %s"
+   47  git -C third_party/imgui tag --sort=-creatordate --format="%(refname:short) %(creatordate:short)" | head -15
+   48  git -C third_party/implot tag --sort=-creatordate --format="%(refname:short) %(creatordate:short)" | head -15
+   49  git -C third_party/imgui checkout v1.93.0
+   50  cd implot
+   51  cd third_party/implot
+   52  make
+   53  cmake -S . -B build -G Ninja -DCMAKE_BUILD_TYPE=Release
+   54  cd ../../
+   55  cmake -S . -B build -G Ninja -DCMAKE_BUILD_TYPE=Release
+   56  cd ../
+   57  cmake -S . -B build -G Ninja -DCMAKE_BUILD_TYPE=Release
+   58  cmake -S . -B build -G Ninja -DCMAKE_BUILD_TYPE=Release
+   59  cmake --help-policy CMP0000
+   60  rm -rf build
+   61  cmake -S . -B build -G Ninja -DCMAKE_BUILD_TYPE=Release
+   62  cmake -S . -B build -G Ninja -DCMAKE_BUILD_TYPE=Release
+   63  rm -rf build
+   64  cmake -S . -B build -G Ninja -DCMAKE_BUILD_TYPE=Release
+   65  cmake --build build
+   66  history > ~/viewer/build_history.txt
